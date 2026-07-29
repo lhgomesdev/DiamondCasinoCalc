@@ -1,6 +1,6 @@
 # 💎 Diamond Casino Heist Calculator
 
-# 🛠️ [SITE](https://lhgomesdev.github.io/DiamondCasinoCalc/)
+# 🛠️ [SITE](https://cassino.lhgomes.dev.br/)
 
 Uma ferramenta web moderna e responsiva desenvolvida para ajudar os jogadores de **Grand Theft Auto Online (GTAO)** a planear e calcular os ganhos finais do **Golpe ao Diamond Casino**.
 
