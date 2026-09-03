@@ -1,6 +1,11 @@
 # 💎 Diamond Casino Heist Calculator
 
-# 🛠️ [SITE](https://cassino.lhgomes.dev.br/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
+
+## 🛠️ [Acesse o site](https://cassino.lhgomes.dev.br/)
 
 Uma ferramenta web moderna e responsiva desenvolvida para ajudar os jogadores de **Grand Theft Auto Online (GTAO)** a planear e calcular os ganhos finais do **Golpe ao Diamond Casino**.
 
@@ -52,3 +57,18 @@ O cálculo do valor líquido ("Net Take") segue a seguinte ordem, conforme defin
 4.  Subtração da Taxa do Lester e da Equipa (Hacker + Atirador + Piloto).
 5.  Divisão do valor restante entre os jogadores.
 6.  Adição do Bónus de Elite (individualmente, após a divisão).
+
+## 🚀 Rodando localmente
+
+Não há build step — é só clonar e abrir o `index.html` no navegador:
+
+```bash
+git clone https://github.com/lhgomesdev/DiamondCasinoCalc
+cd DiamondCasinoCalc
+```
+
+Depois abra `index.html` diretamente (duplo clique ou `start index.html` / `open index.html`).
+
+## 📜 Licença
+
+Distribuído sob a licença MIT — veja [LICENSE](./LICENSE) para mais detalhes.
