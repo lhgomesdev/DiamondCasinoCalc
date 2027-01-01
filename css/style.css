@@ -76,3 +76,16 @@ select {
     appearance: none;
     border-radius: 0 !important;
 }
+
+.site-footer {
+    margin-top: 2rem;
+    text-align: center;
+    text-transform: none;
+    color: #9ca3af;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.site-footer a {
+    color: var(--gta-gold);
+}
